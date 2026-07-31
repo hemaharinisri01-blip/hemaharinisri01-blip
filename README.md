@@ -36,19 +36,10 @@ Building AI, Full Stack & Open Source Projects
 # 💻 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,html,css,js,mysql,git,github,vscode,streamlit&perline=5" />
+  <img src="https://skillicons.dev/icons?i=python,java,html,css,js,mysql,git,github,vscode,streamlit,linux&theme=light" />
 </p>
-
 ---
 
-# 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=hemaharinisri01-blip&show_icons=true&theme=radical" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hemaharinisri01-blip&layout=compact&theme=radical" />
-</p>
-
----
 
 # 🚀 Featured Projects
 
