@@ -38,7 +38,7 @@ Building AI, Full Stack & Open Source Projects
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,java,html,css,js,mysql,git,github,vscode,streamlit,linux&theme=light" />
 </p>
----
+
 
 
 # 🚀 Featured Projects
