@@ -36,11 +36,8 @@ Building AI, Full Stack & Open Source Projects
 ## 💻 Tech Stack
 
 <p align="center">
-
 <img src="https://skillicons.dev/icons?i=python,java,html,css,js,mysql,git,github,vscode,streamlit&theme=light" />
-
 </p>
-
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -51,6 +48,14 @@ Building AI, Full Stack & Open Source Projects
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
+## 📊 GitHub Stats
+
+<p align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=hemaharinisri01-blip&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hemaharinisri01-blip&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
 ## 🛠️ Languages & Tools
 
