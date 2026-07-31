@@ -52,27 +52,13 @@ Building AI, Full Stack & Open Source Projects
 ## 📊 GitHub Stats
 
 <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=hemaharinisri01-blip&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hemaharinisri01-blip&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=hemaharinisri01-blip&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hemaharinisri01-blip&layout=compact&theme=tokyonight&hide_border=true"/>
+
 </p>
 
-## 🛠️ Languages & Tools
-
-- Python
-- Java
-- SQL
-- HTML
-- CSS
-- JavaScript
-- Git
-- GitHub
-- VS Code
-- Jupyter Notebook
-- Google Colab
-- Streamlit
-
----
 
 ## 🚀 Featured Projects
 
