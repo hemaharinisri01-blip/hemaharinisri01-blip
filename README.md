@@ -92,7 +92,7 @@ A web platform connecting citizens, workers, and administrators for efficient wa
 
 📧 Email: hemaharinisri01@gmail.com
 
-💼 LinkedIn: *(https://www.linkedin.com/in/hema-harini-sri-addepalli-8a193b376/)*
+💼 LinkedIn: https://www.linkedin.com/in/hema-harini-sri-addepalli-8a193b376/
 
 
 ---
