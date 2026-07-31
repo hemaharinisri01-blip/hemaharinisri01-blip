@@ -1,9 +1,18 @@
 <h1 align="center">Hi 👋, I'm Hema Harini Sri</h1>
 
-<h3 align="center">B.Tech Computer Science & Artificial Intelligence Student | Python Developer | AI Enthusiast</h3>
+<h3 align="center">
+🎓 B.Tech Computer Science & Artificial Intelligence Student
+</h3>
+
+<p align="center">
+💻 Python Developer • 🤖 AI Enthusiast • 🚀 Open to Internship Opportunities
+</p>
+
+<p align="center">
+Building AI, Full Stack & Open Source Projects
+</p>
 
 ---
-
 ## 👩‍💻 About Me
 
 🎓 B.Tech Student in Computer Science & Artificial Intelligence
